@@ -1,0 +1,285 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* Main Section */
+.products-section {
+  padding: 60px 30px;
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #faf7ff,
+    #f3e8ff,
+    #ede9fe
+  );
+}
+.store-heading {
+color: #8b5cf6 !important;
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1.2;
+  position: relative;
+}
+
+.heading-wrapper {
+  animation: zoomInHeading 1s ease;
+}
+
+.store-heading span {
+  display: block;
+  font-size: 4rem;
+  color: #d5cbf1;
+  font-weight: 700;
+  margin: -15px 0;
+}
+
+/* Social Bar */
+
+.social-bar {
+  position: fixed;
+  left: 0;
+  top: 40%;
+  z-index: 10;
+}
+
+.social-bar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: #8b5cf6;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.4s ease;
+}
+
+.social-bar a:hover {
+  background: #ded8ea;
+  transform: translateX(5px);
+}
+
+/* Heading */
+.products-title {
+  text-align: center;
+
+  font-size: 3rem;
+  font-weight: 700;
+
+  margin-bottom: 50px;
+
+  background: linear-gradient(
+    90deg,
+    #8b5cf6,
+    #c084fc,
+    #e879f9
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: glowTitle 3s ease-in-out infinite;
+}
+
+@keyframes glowTitle {
+  0% {
+    filter: drop-shadow(0 0 5px rgba(192,132,252,0.3));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 15px rgba(192,132,252,0.6));
+  }
+
+  100% {
+    filter: drop-shadow(0 0 5px rgba(192,132,252,0.3));
+  }
+}
+
+/* Product Grid */
+.row {
+  row-gap: 30px;
+}
+
+/* Product Wrapper */
+.col {
+  display: flex;
+  justify-content: center;
+
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Card Styling */
+/* This applies if Card component root has className="product-card" */
+
+.product-card {
+  width: 100%;
+  max-width: 320px;
+
+  border-radius: 25px;
+
+  background: rgba(255,255,255,0.55);
+
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255,255,255,0.5);
+
+  overflow: hidden;
+
+  transition: all 0.4s ease;
+
+  box-shadow:
+    0 10px 25px rgba(139,92,246,0.12);
+}
+
+.product-card:hover {
+  transform:
+    translateY(-12px)
+    scale(1.03);
+
+  box-shadow:
+    0 20px 40px rgba(139,92,246,0.25);
+}
+
+/* Product Image */
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Product Details */
+.product-card-body {
+  padding: 20px;
+}
+
+.product-card-title {
+  color: #6d28d9;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.product-card-price {
+  color: #9333ea;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Button */
+.product-btn {
+  width: 100%;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background: linear-gradient(
+    135deg,
+    #b388ff,
+    #e879f9
+  );
+
+  color: white;
+
+  font-weight: 600;
+
+  transition: all 0.4s ease;
+}
+
+.product-btn:hover {
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #8b5cf6,
+    #c026d3
+  );
+
+  box-shadow:
+    0 10px 20px rgba(168,85,247,0.4);
+}
+
+/* Floating Background Effect */
+.products-section::before {
+  content: "";
+
+  position: fixed;
+
+  top: -150px;
+  left: -150px;
+
+  width: 350px;
+  height: 350px;
+
+  border-radius: 50%;
+
+  background: rgba(216,180,254,0.25);
+
+  filter: blur(80px);
+
+  animation: float1 12s infinite alternate ease-in-out;
+}
+
+.products-section::after {
+  content: "";
+
+  position: fixed;
+
+  right: -150px;
+  bottom: -150px;
+
+  width: 350px;
+  height: 350px;
+
+  border-radius: 50%;
+
+  background: rgba(192,132,252,0.2);
+
+  filter: blur(80px);
+
+  animation: float2 14s infinite alternate ease-in-out;
+}
+
+@keyframes float1 {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(80px);
+  }
+}
+
+@keyframes float2 {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-80px);
+  }
+}

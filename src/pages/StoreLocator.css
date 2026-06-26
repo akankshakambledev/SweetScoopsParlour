@@ -1,0 +1,283 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.store-section {
+  background: #f8f3f8;
+  padding: 90px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Heading */
+
+.store-heading {
+color: #8b5cf6 !important;
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1.2;
+  position: relative;
+}
+
+.heading-wrapper {
+  animation: zoomInHeading 1s ease;
+}
+
+.store-heading span {
+  display: block;
+  font-size: 4rem;
+  color: #d5cbf1;
+  font-weight: 700;
+  margin: -15px 0;
+}
+
+/* Social Bar */
+
+.social-bar {
+  position: fixed;
+  left: 0;
+  top: 40%;
+  z-index: 10;
+}
+
+.social-bar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: #8b5cf6;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.4s ease;
+}
+
+.social-bar a:hover {
+  background: #ded8ea;
+  transform: translateX(5px);
+}
+
+/* Store Card */
+
+.store-card {
+  width: 360px;
+  height: 360px;
+  background: white;
+  border-radius: 50%;
+  text-align: center;
+  position: relative;
+  padding-top: 60px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+
+  transition: all 0.5s ease;
+}
+
+.store-card::before {
+  content: "";
+  position: absolute;
+  inset: -15px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.55);
+  z-index: -1;
+}
+
+.store-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background: #5e3b76;
+  
+}
+
+/* Center Highlight Card */
+
+
+.store-card-active:hover {
+  transform: scale(1.16) translateY(-10px);
+}
+
+.store-card-active h3,
+.store-card-active .read-more,
+.store-card-active .location-icon {
+  color: #8b5cf6;;
+}
+
+/* Image */
+
+.image-wrapper {
+  position: relative;
+  width: 150px;
+  margin: auto;
+}
+
+.image-wrapper img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 6px solid white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Badge */
+
+.outlet-badge {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  background: #8b5cf6;
+  color: white;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  padding: 8px 18px;
+  border-radius: 30px;
+
+  white-space: nowrap;
+}
+
+/* Content */
+
+.store-content {
+  margin-top: 25px;
+}
+
+.store-content h3 {
+  font-size: 2rem;
+  color: #000000;
+  font-weight: 500;
+  line-height: 1.3;
+  padding: 0 25px;
+}
+
+.read-more {
+  text-decoration: none;
+  color: #8b5cf6;;
+  font-size: 18px;
+  font-weight: 500;
+  display: inline-block;
+  margin-top: 15px;
+  position: relative;
+}
+
+.read-more::after {
+  content: "";
+  width: 100%;
+  height: 2px;
+  background: currentColor;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+}
+
+.read-more:hover {
+  letter-spacing: 1px;
+}
+
+
+
+/* Animations */
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+  .store-card-active {
+    transform: scale(1);
+  }
+
+  .store-card {
+    width: 320px;
+    height: 320px;
+  }
+
+  .store-heading {
+    font-size: 2.3rem;
+  }
+
+  .store-heading span {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .store-card {
+    width: 290px;
+    height: 290px;
+  }
+
+  .image-wrapper img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .store-content h3 {
+    font-size: 1.4rem;
+  }
+
+  .social-bar {
+    display: none;
+  }
+} */
+
+
+
+.store-section {
+  background: #f8f3f8;
+  padding: 90px 0;
+  position: relative;
+  overflow: hidden;
+
+  animation: pageZoomOut 1s ease forwards;
+}
+
+@keyframes pageZoomOut {
+  from {
+    opacity: 0;
+    transform: scale(1.15);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.zoom-heading {
+  animation: zoomInHeading 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transform-origin: center;
+}
+
+@keyframes zoomInHeading {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+    filter: blur(10px);
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale(1.1);
+    filter: blur(0);
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
